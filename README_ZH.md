@@ -56,6 +56,7 @@
 - [AuditorProcessual](https://github.com/lucianumm/AuditorProcessual) — 引導巴西法律案件分析、證據追溯、官方來源研究及勞動法起訴狀撰寫。 `Type: Skill` · `Platforms: Cross-platform`
 - [credit-risk-model](https://github.com/W-Y-P/credit-risk-model) — 引導信用風險模型開發、驗證、報告與策略分析。 `Type: Skill` · `Platforms: Cross-platform`
 - [KnowSift](https://github.com/nhppyqys/knowsift) — 將混合研究來源編譯為由證書約束的分層知識文件，保留證據、適用範圍、觀點、爭議與被排除主張。 `Type: Skill` · `Platforms: Codex, Claude Code`
+- [Paper2Scroll](https://github.com/khuang9104/paper2scroll/tree/main/skills/paper2scroll) — 將研究論文轉成可追溯原文的長圖、跨論文綜合圖與論點證據表。 `Type: Skill` · `Platforms: Codex, Claude Code`
 - [TrendCite](https://github.com/Abaco3300/trendcite) — 收集 Hacker News、GitHub、RSS/Atom 與 Reddit 的公開訊號，並轉換為經評分、可追溯來源且包含信心程度與反面論點的內容機會簡報。 `Type: Skill + CLI` · `Platforms: Claude Code`
 - [Xquik x-twitter-scraper](https://github.com/Xquik-dev/x-twitter-scraper) — 透過 REST、MCP、SDK 或 webhook 工作流程處理 X 研究、資料擷取、監測與需確認的發布操作。 `Type: Skill` · `Platforms: Cross-platform`
 
@@ -94,6 +95,7 @@
 - [CreatorSkills](https://github.com/calebvbi/creator-skills-samples) — 引導 Agent 執行 YouTube 腳本撰寫、縮圖構思、SEO 與受眾輪廓等內容創作者工作流程。 `Type: Collection` · `Platforms: Cross-platform`
 - [EditRoast Open Skills](https://github.com/ELForestBali/editroast-open-skills) — 提供兩個可重複使用的 Agent Skills，協助逐章分析與校對完整書稿，支援本機檔案準備及可續接的處理流程。 `Type: Collection` · `Platforms: Claude Code, Codex`
 - [Fillfolio portfolio MCP skills](https://github.com/fillfolio/portfolio-mcp-skills) — 引導 Agent 透過已授權的 Fillfolio MCP 連線，執行唯讀投資組合、現金、支出及預算檢視。 `Type: Collection` · `Platforms: Codex`
+- [GoVisit Toolkit](https://github.com/inhotel-io/govisit-toolkit) — 提供可重複使用的 Agent Skills，透過 GoVisit 探索並讀取已發布的目的地、在地商家與旅遊文件。 `Type: Collection` · `Platforms: Claude Code, Codex, GitHub Copilot, Cursor`
 - [HyperFrames](https://github.com/heygen-com/hyperframes/tree/main/skills) — 引導 Agent 使用 HeyGen 的開源 AI 影片編輯器製作影片：建立、剪輯及重製影片、為既有素材加上字幕、移植 Remotion 專案，並將 HTML 組合算繪為 MP4。 `Type: Collection + CLI` · `Platforms: Claude Code, Codex, Cursor, Gemini CLI`
 - [mblode/agent-skills](https://github.com/mblode/agent-skills) — 以 27 個技能引導 Agent 執行 UI 與字體稽核、程式碼審查、文件撰寫、PR 維護與 npm 發布。 `Type: Collection` · `Platforms: Claude Code, Codex`
 - [NotFair](https://github.com/nowork-studio/notfair-plugin) — 引導 Agent 運用即時行銷資料執行 SEO、GEO、付費廣告與分析工作流程，並在變更前取得核准。 `Type: Collection` · `Platforms: Cross-platform`
@@ -124,6 +126,7 @@
 - [TweetClaw](https://github.com/Xquik-dev/tweetclaw) — 提供受控的 X 研究、發布、媒體、追蹤者匯出、抽獎與監測工作流程。 `Type: Plugin + Skill` · `Platforms: OpenClaw, Agent Skills-compatible agents`
 - [UNSLOP](https://github.com/0design/unslop-skill) — 使用完整外掛設定，依設計系統契約與固定版本規則稽核生成的 UI，並撰寫修正計畫（[網站](https://oleg.design/unslop)）。 `Type: Plugin + Skill` · `Platforms: Claude Code, Codex`
 - [usage-float](https://github.com/akiiwa-games/usage-float) — 透過無介面 CLI、本機 JSON 快取與 check-quota 技能，為 Agent 路由工作流程匯出多帳號訂閱額度與重置視窗遙測，並提供 Windows 額度懸浮面板。 `Type: CLI + Skill` · `Platforms: Claude Code, Codex, Antigravity, Paseo`
+- [Wavegrain](https://github.com/wavegrain/wavegrain-mcp) - 讓 Agent 透過託管的 MCP 伺服器、Claude Code 外掛與 Agent Skill，在 Wavegrain 帳號中規劃、製作、編輯、排程及匯出 TikTok 投影片與 Instagram 輪播貼文（[網站](https://wavegrain.com)）。 `Type: MCP + Plugin + Skill` · `Platforms: Cross-platform`
 
 ## 使用收錄專案
 
