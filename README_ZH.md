@@ -128,6 +128,7 @@
 - [Wavegrain](https://github.com/wavegrain/wavegrain-mcp) - 讓 Agent 透過託管的 MCP 伺服器、Claude Code 外掛與 Agent Skill，在 Wavegrain 帳號中規劃、製作、編輯、排程及匯出 TikTok 投影片與 Instagram 輪播貼文（[網站](https://wavegrain.com)）。 `Type: MCP + Plugin + Skill` · `Platforms: Cross-platform`
 
 - [Soloknuckle](https://github.com/z99wE/soloknuckle) — 本機 CLI 與 MCP 伺服器，以暫存差異密鑰掃描、破壞性指令判決、變異評分與不穩定測試偵測，為 AI 撰寫的變更設立關卡。 `Type: CLI + MCP` · `Platforms: Claude Code, Codex, OpenCode`
+
 ## 使用收錄專案
 
 1. 開啟條目所連結的正式來源，閱讀最新文件。
