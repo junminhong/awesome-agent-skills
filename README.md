@@ -137,6 +137,7 @@ This repository is not a package registry, a host for community skill files, a s
 Compatibility and availability can change; the upstream repository is the source of truth.
 
 - [Soloknuckle](https://github.com/z99wE/soloknuckle) — Local CLI + MCP server that gates AI-written changes with staged-diff secret scanning, a destructive-command verdict, mutation scoring, and flaky-test detection. `Type: CLI + MCP` · `Platforms: Claude Code, Codex, OpenCode`
+
 ## Contributing
 
 For a normal listing pull request:
