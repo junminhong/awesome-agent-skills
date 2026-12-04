@@ -58,6 +58,7 @@ This repository is not a package registry, a host for community skill files, a s
 - [KnowSift](https://github.com/nhppyqys/knowsift) — Compiles mixed research sources into certificate-backed knowledge documents that preserve evidence, scope, viewpoints, disputes, and rejected claims. `Type: Skill` · `Platforms: Codex, Claude Code`
 - [Paper2Scroll](https://github.com/khuang9104/paper2scroll/tree/main/skills/paper2scroll) — Turns research papers into source-backed infographics, cross-paper synthesis maps, and a claim and evidence table. `Type: Skill` · `Platforms: Codex, Claude Code`
 - [TrendCite](https://github.com/Abaco3300/trendcite) — Collects public Hacker News, GitHub, RSS/Atom, and Reddit signals and turns them into scored, source-traceable content opportunity briefs with confidence and counterpoints. `Type: Skill + CLI` · `Platforms: Claude Code`
+- [ReachSocial](https://github.com/artiehinz/ReachSocial.dev/tree/main/skills/reachsocial) — Guides agents through source-linked research using public social profiles, posts, and feeds via ReachSocial. `Type: Skill` · `Platforms: Cross-platform`
 - [Xquik x-twitter-scraper](https://github.com/Xquik-dev/x-twitter-scraper) — Routes X research, extraction, monitoring, and confirmation-gated publishing through REST, MCP, SDK, or webhook workflows. `Type: Skill` · `Platforms: Cross-platform`
 
 #### Communication & Writing
