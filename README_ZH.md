@@ -58,6 +58,7 @@
 - [KnowSift](https://github.com/nhppyqys/knowsift) — 將混合研究來源編譯為由證書約束的分層知識文件，保留證據、適用範圍、觀點、爭議與被排除主張。 `Type: Skill` · `Platforms: Codex, Claude Code`
 - [Paper2Scroll](https://github.com/khuang9104/paper2scroll/tree/main/skills/paper2scroll) — 將研究論文轉成可追溯原文的長圖、跨論文綜合圖與論點證據表。 `Type: Skill` · `Platforms: Codex, Claude Code`
 - [TrendCite](https://github.com/Abaco3300/trendcite) — 收集 Hacker News、GitHub、RSS/Atom 與 Reddit 的公開訊號，並轉換為經評分、可追溯來源且包含信心程度與反面論點的內容機會簡報。 `Type: Skill + CLI` · `Platforms: Claude Code`
+- [TruckerFetch](https://github.com/truckerfetch/truckerfetch-agent-skills/tree/main/skills/truckerfetch) — 透過 TruckerFetch，依據有來源日期的資料研究美國汽車運輸業者、營運許可及已觀測到的保險申報紀錄。 `Type: Skill` · `Platforms: Codex`
 - [Xquik x-twitter-scraper](https://github.com/Xquik-dev/x-twitter-scraper) — 透過 REST、MCP、SDK 或 webhook 工作流程處理 X 研究、資料擷取、監測與需確認的發布操作。 `Type: Skill` · `Platforms: Cross-platform`
 
 #### 溝通與寫作
