@@ -87,6 +87,7 @@
 - [Syncbook](https://github.com/theguysaccount/syncbook-agent) — 準備由本人審核的個人檔案，尋找互惠合作夥伴，並透過限權 Agent 存取協調合作。 `Type: Skill` · `Platforms: Cross-platform`
 - [Travel Records](https://github.com/playsolo/travel-records-skill) — 核對旅行預訂、帳單及其他文件，整理可追溯來源的旅行紀錄與消費明細。 `Type: Skill` · `Platforms: Codex`
 - [wiki](https://github.com/plasma-ai/wiki/tree/main/wiki/skills/wiki) — 透過具確定性行為的 CLI，建立並查詢已索引的 Markdown 知識庫。 `Type: Skill` · `Platforms: Codex, Claude Code`
+- [Yumi Decision Ledger](https://github.com/noqt/yumi-decision-ledger) — 對帳明確提供的決策與修訂紀錄，並比對 Agent 交接卡是否符合更新後的紀錄。 `Type: Skill` · `Platforms: Codex`
 
 ### Skill Collections
 
