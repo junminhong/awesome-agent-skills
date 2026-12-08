@@ -48,6 +48,7 @@
 - [Shipvela](https://github.com/stefanautomateed/shipvela-codex/tree/main/skills/shipvela-publish) — 透過託管的 OAuth MCP 連接器發布靜態網站，保留擁有者核准、部署追蹤與建置日誌。 `Type: Skill` · `Platforms: Codex, Claude Code`
 - [Openhook](https://github.com/openhook-dev/openhook-inbox/tree/main/skills/openhook) — 透過 MCP 或 REST 建立 webhook 收件匣、檢查回呼，並將事件轉送至本機處理程式。 `Type: Skill` · `Platforms: Cross-platform`
 - [reverse-engineer-anything](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything) — 透過 REA 證據分析已發布的二進位與 JavaScript/Electron 應用；原生深度分析需另行安裝 Hopper、Ghidra 或 IDA。 `Type: Skill` · `Platforms: Codex`
+- [robodebut-submissions](https://github.com/hboon/robodebut-kiro/tree/main/skills/robodebut-submissions) — 準備首頁上清楚可見、可供搜尋引擎追蹤的徽章連結，並在網站擁有者授權後將網站送交 RoboDebut 人工審核。 `Type: Skill` · `Platforms: Kiro`
 - [UIZZE anti-ui-slop](https://github.com/uizze/uizze/tree/main/skills/anti-ui-slop) — 根據真實介面參考建立產品專屬 UI 設計契約，並執行發布前完成度檢查。 `Type: Skill` · `Platforms: Cross-platform`
 - [what-could-break](https://github.com/stas4000/what-could-break) — 追蹤未提交的變更在自身 diff 之外可能破壞的範圍，並要求實際執行程式碼來證明安全結論，而非只描述風險。 `Type: Skill` · `Platforms: Codex, Claude Code`
 
