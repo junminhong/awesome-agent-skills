@@ -123,6 +123,7 @@
 - [go-public](https://github.com/B0yko/go-public) — 引導 Agent 稽核 Git 歷史中的機密與個人資料，經人工審閱修正後產生匯出副本，並在發布前重新掃描。 `Type: Plugin + Skill` · `Platforms: Claude Code`
 - [looot](https://github.com/loootai/looot-plugin) — 透過一個預付 API Key，為 Agent 提供工作信箱與電話查詢、信箱驗證及公司資訊補全。 `Type: Plugin` · `Platforms: Claude Code, Codex, Cursor`
 - [OpenSocrates](https://github.com/ParkerHwang/OpenSocrates) — 以可重複使用的推理程序，引導 Agent 檢查假設、比較選項及評估證據。 `Type: Plugin + Skill` · `Platforms: Claude, Claude Code, Codex, Antigravity`
+- [OursMeme Agent Skills](https://github.com/muranwirebaugh-cmyk/oursmeme-agent-skills) — 透過兩個遠端 MCP 伺服器與 Binance Agentic Wallet 權限隔離技能，讓 AI Agent 無須交出私鑰即可接入 BNB Chain 永續合約交易市場（支援 BTC、ETH 與 24/7 Pyth 黃金，涵蓋 0 手續費與 0.02% 平衡低費雙模式，[網站](https://ours.meme)）。 `Type: MCP + Plugin + Skill` · `Platforms: Cross-platform`
 - [QFactory](https://github.com/0design/qfactory-skill) — 引導 Agent 從 QFactory 目錄尋找及調整可重複使用的工作流程，再透過 Q-Core 在本機執行已核准的工作流程（[網站](https://qfactory.io)）。 `Type: Plugin + Skill` · `Platforms: Claude Code, Codex`
 - [rhost](https://github.com/starfield17/rhost) — 讓 Agent 在可透過 SSH 連線的 Linux 主機上，以近似本機程序的語義執行一般指令。 `Type: CLI + Plugin + Skill` · `Platforms: Agent Skills-compatible agents`
 - [SandBase](https://github.com/sandbaseai/cli) — 透過本機 CLI 管理的 MCP 橋接器與 Agent Skill，讓 AI Agent 連接統一的模型與工具 API。 `Type: CLI + MCP + Skill` · `Platforms: Cross-platform`
