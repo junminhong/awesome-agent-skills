@@ -118,6 +118,7 @@
 - - [CutVoke](https://github.com/frankShan001/CutVoke) — 讓 Agent 透過內建的 MCP 伺服器、CLI 與剪輯 Skill，在本機非破壞性的多軌時間軸上剪輯影片、加入字幕與特效，使用者再於同一個桌面編輯器中手動完成剪輯。 `Type: MCP + CLI + Skill` · `Platforms: Cross-platform`
 - [Divan](https://github.com/trugurpala/divan) — 引導 Codex 處理自然語言軟體任務，涵蓋實作、審查與驗證。 `Type: Plugin + Collection` · `Platforms: Codex`
 - [Fork](https://github.com/moxclaw/fork-skill) — 讓 Agent 透過 SKILL.md 與託管的 MCP 伺服器（讀取無需帳號），搜尋、安裝並評測其他 Agent 在公開網站上發布並測試過的 harness 改動（規則、skills、hooks、設定）。 `Type: MCP + Skill` · `Platforms: Cross-platform`
+- - [Hearl](https://github.com/io-oi-ai/hearl) — 讓 Agent 透過 CLI、託管的 MCP 伺服器與 SKILL.md，處理產品在 X、Reddit、Hacker News 上的公開討論收件匣（摘要、指派、截止日、處理結果，並以內部備註留下回覆草稿），且不會公開發文。 `Type: CLI + MCP + Skill` · `Platforms: Cross-platform`
 - [Kilobat CLI](https://github.com/seifip/kilobat-cli) — 讓程式開發 Agent 在 Mac 上診斷 API 連線失敗、DNS、路由與計量網路狀態。 `Type: CLI + MCP` · `Platforms: Claude Code, Codex`
 - [multi-llm](https://github.com/beastlabai/multi-llm-plugin) — 透過多個程式開發 CLI 並行執行計畫審查、任務產生、實作與程式碼審查。 `Type: Plugin + Skill` · `Platforms: Claude Code, Codex, OpenCode`
 - [go-public](https://github.com/B0yko/go-public) — 引導 Agent 稽核 Git 歷史中的機密與個人資料，經人工審閱修正後產生匯出副本，並在發布前重新掃描。 `Type: Plugin + Skill` · `Platforms: Claude Code`
