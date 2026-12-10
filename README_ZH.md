@@ -112,7 +112,7 @@
 
 ### Tooling & Integrations
 
-- [500Toolbox MCP](https://www.npmjs.com/package/@500toolbox/mcp) - 託管式 MCP 伺服器，提供 30 個用於網路、SEO、雜湊、PDF 與圖片任務的工具。需要 API 金鑰，免費方案每月 100 點額度，另有 200 點迎新額度，之後依成功呼叫次數付費。 `Type: MCP` · `Platforms: Cross-platform`
+- [500Toolbox MCP](https://www.npmjs.com/package/@500toolbox/mcp) - 託管式 MCP 伺服器，提供 30 個用於網路、SEO、雜湊、PDF 與圖片任務的工具，需要 API 金鑰，免費方案每月 100 點額度，另有 200 點迎新額度，之後依成功呼叫次數付費。 `Type: MCP` · `Platforms: Cross-platform`
 - [Agent QA](https://github.com/vostride/agent-qa) — 透過 CLI、MCP 伺服器與三個以證據為導向的 Agent Skills，執行自然語言網頁與行動應用程式 QA 工作流程。 `Type: CLI + MCP + Collection` · `Platforms: Codex, Agent Skills-compatible agents`
 - [AgentCompass](https://github.com/akiiwa-games/AgentCompass/tree/main/skills/agent-compass) — 依任務適配度與訂閱額度視窗分派 Agent 任務，並提供可選的 PreToolUse 啟動門禁。 `Type: CLI + Skill` · `Platforms: Claude Code, Codex, Antigravity, Paseo`
 - [call-me](https://github.com/radres/call-me) — 讓 Agent 撥打電話或傳簡訊到使用者的 iPhone 或 Android 手機、朗讀問題，並透過託管的 MCP 伺服器與付費配套 App 將口頭回答轉成文字傳回。 `Type: MCP + Plugin + Skill` · `Platforms: Cross-platform`
