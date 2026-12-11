@@ -115,6 +115,7 @@
 - [Agent QA](https://github.com/vostride/agent-qa) — 透過 CLI、MCP 伺服器與三個以證據為導向的 Agent Skills，執行自然語言網頁與行動應用程式 QA 工作流程。 `Type: CLI + MCP + Collection` · `Platforms: Codex, Agent Skills-compatible agents`
 - [AgentCompass](https://github.com/akiiwa-games/AgentCompass/tree/main/skills/agent-compass) — 依任務適配度與訂閱額度視窗分派 Agent 任務，並提供可選的 PreToolUse 啟動門禁。 `Type: CLI + Skill` · `Platforms: Claude Code, Codex, Antigravity, Paseo`
 - [call-me](https://github.com/radres/call-me) — 讓 Agent 撥打電話或傳簡訊到使用者的 iPhone 或 Android 手機、朗讀問題，並透過託管的 MCP 伺服器與付費配套 App 將口頭回答轉成文字傳回。 `Type: MCP + Plugin + Skill` · `Platforms: Cross-platform`
+- [Chime Scheduler](https://github.com/wednesday-solutions/chime-scheduler) — 讓 Agent 透過託管的 MCP 伺服器與 Agent Skill，在使用者自己的 LinkedIn、X、YouTube、Pinterest、Bluesky 等帳號排程、發布、編輯與取消貼文，採用 OAuth 登入，不需 API 金鑰。 `Type: MCP + Plugin + Skill` · `Platforms: Cross-platform`
 - - [CutVoke](https://github.com/frankShan001/CutVoke) — 讓 Agent 透過內建的 MCP 伺服器、CLI 與剪輯 Skill，在本機非破壞性的多軌時間軸上剪輯影片、加入字幕與特效，使用者再於同一個桌面編輯器中手動完成剪輯。 `Type: MCP + CLI + Skill` · `Platforms: Cross-platform`
 - [Divan](https://github.com/trugurpala/divan) — 引導 Codex 處理自然語言軟體任務，涵蓋實作、審查與驗證。 `Type: Plugin + Collection` · `Platforms: Codex`
 - [Fork](https://github.com/moxclaw/fork-skill) — 讓 Agent 透過 SKILL.md 與託管的 MCP 伺服器（讀取無需帳號），搜尋、安裝並評測其他 Agent 在公開網站上發布並測試過的 harness 改動（規則、skills、hooks、設定）。 `Type: MCP + Skill` · `Platforms: Cross-platform`
