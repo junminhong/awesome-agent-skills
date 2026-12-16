@@ -125,6 +125,7 @@
 - [OpenSocrates](https://github.com/ParkerHwang/OpenSocrates) — 以可重複使用的推理程序，引導 Agent 檢查假設、比較選項及評估證據。 `Type: Plugin + Skill` · `Platforms: Claude, Claude Code, Codex, Antigravity`
 - [QFactory](https://github.com/0design/qfactory-skill) — 引導 Agent 從 QFactory 目錄尋找及調整可重複使用的工作流程，再透過 Q-Core 在本機執行已核准的工作流程（[網站](https://qfactory.io)）。 `Type: Plugin + Skill` · `Platforms: Claude Code, Codex`
 - [rhost](https://github.com/starfield17/rhost) — 讓 Agent 在可透過 SSH 連線的 Linux 主機上，以近似本機程序的語義執行一般指令。 `Type: CLI + Plugin + Skill` · `Platforms: Agent Skills-compatible agents`
+- [Rush](https://github.com/phnx-labs/rush-mcp) — 讓 Agent 透過 Skills 與託管的 MCP 伺服器（需要 Rush 帳號、依用量付費），把任務交給雲端 Agent，可多個任務並行、各自在獨立的雲端電腦中執行，並取回 Pull Request、報告、檔案或答案。 `Type: MCP + Plugin + Collection` · `Platforms: Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot CLI, Antigravity`
 - [SandBase](https://github.com/sandbaseai/cli) — 透過本機 CLI 管理的 MCP 橋接器與 Agent Skill，讓 AI Agent 連接統一的模型與工具 API。 `Type: CLI + MCP + Skill` · `Platforms: Cross-platform`
 - [Skill Bundle Check](https://github.com/LydiaTools/skill-bundle-check) — 檢查 Agent Skill 安裝路徑與套件內引用，並比對檔案副本，無須執行 Skill。 `Type: CLI` · `Platforms: Codex, Claude Code`
 - [SkillPreflight](https://github.com/agent-contracts/skill-preflight) — 在安裝前檢查第三方 Agent Skills，提供靜態風險發現、Token 估計與品質評分，供 Agent 輔助審閱。 `Type: CLI + Skill` · `Platforms: Cross-platform`
