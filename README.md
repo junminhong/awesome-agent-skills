@@ -72,6 +72,7 @@ This repository is not a package registry, a host for community skill files, a s
 
 #### Creative & Media
 
+- [DIYPets Creator](https://github.com/smresponsibilities/diypets/tree/main/skills/diypets-creator) — Creates, auto-rigs, and animates native desktop mascot pets from SVG through the DIYPets MCP server, with reactions to agent lifecycle events; requires the native diypets binary. `Type: Skill + MCP` · `Platforms: Claude Code, Cursor`
 - [figure-rebuild](https://github.com/TH1RT3EN-LI/figure-rebuild) — Reconstructs paper figures and technical diagrams as editable PowerPoint shapes, live text, and connectors, with audited LaTeX assets. `Type: Skill + CLI` · `Platforms: Codex`
 - [InkRoom Prompts Skill](https://github.com/InkRoom-AI/inkroom-prompts/tree/main/skills/inkroom-prompts) — Finds public image prompts with their original examples and helps rewrite prompt text. `Type: Skill` · `Platforms: Codex, Claude Code`
 - [runapi-cli-skill](https://github.com/runapi-ai/cli-skill) — Teaches agents to run image, video, audio, and language-model jobs through the RunAPI CLI. `Type: Skill` · `Platforms: Cross-platform`
