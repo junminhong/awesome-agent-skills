@@ -72,6 +72,7 @@
 
 #### 創意與媒體
 
+- [DIYPets Creator](https://github.com/smresponsibilities/diypets/tree/main/skills/diypets-creator) — 透過 DIYPets MCP 伺服器，從 SVG 建立、自動綁定並動畫化原生桌面吉祥物寵物，並可對 Agent 生命週期事件作出反應；需要原生 diypets 執行檔。 `Type: Skill + MCP` · `Platforms: Claude Code, Cursor`
 - [figure-rebuild](https://github.com/TH1RT3EN-LI/figure-rebuild) — 將論文插圖與技術示意圖復建為可編輯的 PowerPoint 圖形、文字與連接器，並保留經稽核的 LaTeX 素材。 `Type: Skill + CLI` · `Platforms: Codex`
 - [InkRoom Prompts Skill](https://github.com/InkRoom-AI/inkroom-prompts/tree/main/skills/inkroom-prompts) — 搜尋附原始示例圖的公開圖片提示詞，並協助改寫提示詞文字。 `Type: Skill` · `Platforms: Codex, Claude Code`
 - [runapi-cli-skill](https://github.com/runapi-ai/cli-skill) — 教導 Agent 透過 RunAPI CLI 執行影像、影片、音訊與語言模型工作。 `Type: Skill` · `Platforms: Cross-platform`
