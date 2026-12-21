@@ -107,6 +107,7 @@
 - [Research Agent Skills](https://github.com/KalarisLabs/research-agent-skills) — 引導 Agent 完成完整的學術研究生命週期：文獻與系統性回顧、假設生成、實驗設計、各領域資料分析、論文寫作、引用核對、期刊投稿與同儕審查。 `Type: Collection` · `Platforms: Cross-platform`
 - [Slashskills](https://github.com/tushaarmehtaa/tushar-skills) — 引導 Agent 執行軟體設計、實作、發布檢查與文件撰寫工作流程。 `Type: Collection` · `Platforms: Codex, Claude Code, Cursor`
 - [Solaris Dev Shop](https://github.com/Shaisolaris/solaris-dev-shop) — 將任務指派給一個可問責的 specialist skill，並提供該 specialist 的 skill 檔案。 `Type: Collection` · `Platforms: Cross-platform`
+- [SpideyData Agent Skills](https://github.com/spideydata/spideydata-skills) — 引導代理完成網路研究、關鍵字與 SERP 分析、技術 SEO 審查、CSV 與 JSON 資料檢查、Reddit 與社群研究、廣告活動分析及 Google Maps 在地商家工作流程，並透過託管的 SpideyData MCP 伺服器取得即時資料。 `Type: Collection` · `Platforms: Cross-platform`
 - [Suede Creator Skills](https://github.com/JasonColapietro/suede-creator-skills) — 涵蓋 Agent 編排、程式碼審查、評估、產品、設計與成長工作流程的多領域集合。 `Type: Collection` · `Platforms: Cross-platform`
 - [The Enso Method](https://github.com/EnsoDynamics/enso-method) — 引導程式設計代理執行需求、設計、實作與審查，並記錄業務假設、佐證與信心程度。 `Type: Collection` · `Platforms: Claude Code, Codex`
 
