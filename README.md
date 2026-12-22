@@ -90,6 +90,7 @@ This repository is not a package registry, a host for community skill files, a s
 
 ### Skill Collections
 
+- [A7s Analytics (A7s.ai)](https://github.com/A7s-AI/a7s/tree/main/skills) — Audits analytics SDKs, PII or secret leaks in telemetry calls, robots.txt AI-crawler access, and SEO telemetry using offline read-only Node.js scripts and optional hosted A7s.ai MCP workflows. `Type: Collection` · `Platforms: Cross-platform`
 - [Agent Toolkit](https://github.com/ulises-jeremias/agent-toolkit) — Equips coding assistants with a reusable catalog of Agent Skills, personas, MCP templates, and multi-agent loop and swarm workflows. `Type: Collection` · `Platforms: Claude Code, Cursor, OpenCode, GitHub Copilot, Windsurf, Pi`
 - [BlockVectra skills](https://github.com/blockvectra/skills) — Guides agents through EVM RPC and indexed-data queries, wallet-signature sign-up, and API key management. `Type: Collection` · `Platforms: Claude Code`
 - [Code2Skill](https://github.com/leechen298/Code2Skill) — Turns authorized application source code into runnable Function, MCP tool, workflow Skill, and offline-test packages, with separate flow and source review skills. `Type: Collection` · `Platforms: Codex, Claude Code, Kimi Code`
