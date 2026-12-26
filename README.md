@@ -75,6 +75,7 @@ This repository is not a package registry, a host for community skill files, a s
 - [figure-rebuild](https://github.com/TH1RT3EN-LI/figure-rebuild) — Reconstructs paper figures and technical diagrams as editable PowerPoint shapes, live text, and connectors, with audited LaTeX assets. `Type: Skill + CLI` · `Platforms: Codex`
 - [InkRoom Prompts Skill](https://github.com/InkRoom-AI/inkroom-prompts/tree/main/skills/inkroom-prompts) — Finds public image prompts with their original examples and helps rewrite prompt text. `Type: Skill` · `Platforms: Codex, Claude Code`
 - [runapi-cli-skill](https://github.com/runapi-ai/cli-skill) — Teaches agents to run image, video, audio, and language-model jobs through the RunAPI CLI. `Type: Skill` · `Platforms: Cross-platform`
+- [Kavel Video Director](https://github.com/CodeByJJ/kavel-video-director-mcp) — Guides coding agents through 4K audio-synced AI video and [funny AI video maker](https://www.kavel.ai/video/funny-ai-video-generator) workflows via Kavel hosted Streamable HTTP MCP and zero-auth model discovery. `Type: Skill + MCP` · `Platforms: Claude Code, Codex, Gemini CLI`
 
 #### Productivity & Organization
 
