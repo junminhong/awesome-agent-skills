@@ -110,6 +110,7 @@ This repository is not a package registry, a host for community skill files, a s
 - [Solaris Dev Shop](https://github.com/Shaisolaris/solaris-dev-shop) — Routes a task to one accountable specialist skill and supplies that specialist's skill files. `Type: Collection` · `Platforms: Cross-platform`
 - [Suede Creator Skills](https://github.com/JasonColapietro/suede-creator-skills) — A multi-domain collection covering agent orchestration, code review, evaluation, product, design, and growth workflows. `Type: Collection` · `Platforms: Cross-platform`
 - [The Enso Method](https://github.com/EnsoDynamics/enso-method) — Guides coding agents through requirements, design, implementation and review while recording business assumptions with evidence and confidence. `Type: Collection` · `Platforms: Claude Code, Codex`
+- [txguard](https://github.com/idioma/txguard) — Pre-sign Web3 transaction simulation, EIP-712 typed-data screening, and token honeypot safety skills (`txguard-preflight`, `txguard-token-safety`, `txguard-eip712-firewall`) across 12 EVM chains and Solana. `Type: Skill Collection` · `Platforms: Claude Code, Codex, Cursor`
 
 ### Tooling & Integrations
 
