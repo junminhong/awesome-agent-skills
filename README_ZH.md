@@ -128,6 +128,7 @@
 - [QFactory](https://github.com/0design/qfactory-skill) — 引導 Agent 從 QFactory 目錄尋找及調整可重複使用的工作流程，再透過 Q-Core 在本機執行已核准的工作流程（[網站](https://qfactory.io)）。 `Type: Plugin + Skill` · `Platforms: Claude Code, Codex`
 - [rhost](https://github.com/starfield17/rhost) — 讓 Agent 在可透過 SSH 連線的 Linux 主機上，以近似本機程序的語義執行一般指令。 `Type: CLI + Plugin + Skill` · `Platforms: Agent Skills-compatible agents`
 - [SandBase](https://github.com/sandbaseai/cli) — 透過本機 CLI 管理的 MCP 橋接器與 Agent Skill，讓 AI Agent 連接統一的模型與工具 API。 `Type: CLI + MCP + Skill` · `Platforms: Cross-platform`
+- [Sato Agent](https://github.com/satohubai/sato-agent) — 讓 Agent 成為鏈上代理，在擁有者設定的限額內交易代幣、跨鏈轉移資產並使用 x402 付款。 `Type: CLI + MCP` · `Platforms: Cross-platform`
 - [SensAI GSC](https://github.com/sensai-academy/sensai-gsc) — 讓 Agent 透過本機 MCP 伺服器或命令列工具，以唯讀方式存取 Google Search Console 的資源、搜尋成效、Sitemap 和網址審查資料。 `Type: CLI + MCP` · `Platforms: Claude Code, Codex, Claude Desktop, Cursor, VS Code`
 - [Skill Bundle Check](https://github.com/LydiaTools/skill-bundle-check) — 檢查 Agent Skill 安裝路徑與套件內引用，並比對檔案副本，無須執行 Skill。 `Type: CLI` · `Platforms: Codex, Claude Code`
 - [SkillPreflight](https://github.com/agent-contracts/skill-preflight) — 在安裝前檢查第三方 Agent Skills，提供靜態風險發現、Token 估計與品質評分，供 Agent 輔助審閱。 `Type: CLI + Skill` · `Platforms: Cross-platform`
