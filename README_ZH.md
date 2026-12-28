@@ -72,6 +72,7 @@
 
 #### 創意與媒體
 
+- [DESIGN:OS Brand](https://github.com/jangtrinh/design-os-brand) — 讓 Agent 從品牌簡報出發，完成標誌、標籤與包裝盒，並檢查印刷、越南文字體與食品標示。 `Type: Skill + CLI + MCP` · `Platforms: Claude Code, Codex, Gemini CLI, Grok Build`
 - [figure-rebuild](https://github.com/TH1RT3EN-LI/figure-rebuild) — 將論文插圖與技術示意圖復建為可編輯的 PowerPoint 圖形、文字與連接器，並保留經稽核的 LaTeX 素材。 `Type: Skill + CLI` · `Platforms: Codex`
 - [InkRoom Prompts Skill](https://github.com/InkRoom-AI/inkroom-prompts/tree/main/skills/inkroom-prompts) — 搜尋附原始示例圖的公開圖片提示詞，並協助改寫提示詞文字。 `Type: Skill` · `Platforms: Codex, Claude Code`
 - [runapi-cli-skill](https://github.com/runapi-ai/cli-skill) — 教導 Agent 透過 RunAPI CLI 執行影像、影片、音訊與語言模型工作。 `Type: Skill` · `Platforms: Cross-platform`
