@@ -73,6 +73,7 @@
 #### 創意與媒體
 
 - [figure-rebuild](https://github.com/TH1RT3EN-LI/figure-rebuild) — 將論文插圖與技術示意圖復建為可編輯的 PowerPoint 圖形、文字與連接器，並保留經稽核的 LaTeX 素材。 `Type: Skill + CLI` · `Platforms: Codex`
+- [Flux Image](https://github.com/AceDataCloud/Skills/tree/main/skills/flux-image) — 透過 Ace Data Cloud 付費 API，引導 Agent 選擇對應的 Flux 模型，依文字生成影像或編輯參考照片。 `Type: Skill` · `Platforms: Cross-platform`
 - [InkRoom Prompts Skill](https://github.com/InkRoom-AI/inkroom-prompts/tree/main/skills/inkroom-prompts) — 搜尋附原始示例圖的公開圖片提示詞，並協助改寫提示詞文字。 `Type: Skill` · `Platforms: Codex, Claude Code`
 - [runapi-cli-skill](https://github.com/runapi-ai/cli-skill) — 教導 Agent 透過 RunAPI CLI 執行影像、影片、音訊與語言模型工作。 `Type: Skill` · `Platforms: Cross-platform`
 
