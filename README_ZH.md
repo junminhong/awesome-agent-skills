@@ -111,6 +111,7 @@
 - [Suede Creator Skills](https://github.com/JasonColapietro/suede-creator-skills) — 涵蓋 Agent 編排、程式碼審查、評估、產品、設計與成長工作流程的多領域集合。 `Type: Collection` · `Platforms: Cross-platform`
 - [Taskade Skills](https://github.com/taskade/skills) — 引導 Agent 透過託管的 Taskade MCP 伺服器，在 Taskade 工作區中建立、檢查及修正 Taskade Genesis 應用程式、AI Agent 與自動化流程，並撰寫呼叫 Taskade API 的程式碼。 `Type: Collection` · `Platforms: Cross-platform`
 - [The Enso Method](https://github.com/EnsoDynamics/enso-method) — 引導程式設計代理執行需求、設計、實作與審查，並記錄業務假設、佐證與信心程度。 `Type: Collection` · `Platforms: Claude Code, Codex`
+- [Workflow Verification Skills](https://github.com/vxxqv/workflow-verification-skills) — 透過本機 Python 檢查，協助 Agent 偵測產出檔案的變更及記錄下來的命令輸出是否出現退化。 `Type: Collection` · `Platforms: Claude Code, Codex`
 
 ### Tooling & Integrations
 
