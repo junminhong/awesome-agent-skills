@@ -72,6 +72,7 @@
 
 #### 創意與媒體
 
+- [ecommerce-image-video-preflight-checklist](https://github.com/ApexerAI/ecommerce-image-video-preflight-checklist) — MIT 開源電商商品圖與影片上架前質檢 Agent Skills（`SKILL.md`），涵蓋白底 RGB 255 核驗、批次補白、詳情長圖切圖、ICC/EXIF/XMP 色彩中繼資料檢查與 9:16 商品影片安全區檢測。 `Type: Collection` · `Platforms: Cross-platform`
 - [figure-rebuild](https://github.com/TH1RT3EN-LI/figure-rebuild) — 將論文插圖與技術示意圖復建為可編輯的 PowerPoint 圖形、文字與連接器，並保留經稽核的 LaTeX 素材。 `Type: Skill + CLI` · `Platforms: Codex`
 - [InkRoom Prompts Skill](https://github.com/InkRoom-AI/inkroom-prompts/tree/main/skills/inkroom-prompts) — 搜尋附原始示例圖的公開圖片提示詞，並協助改寫提示詞文字。 `Type: Skill` · `Platforms: Codex, Claude Code`
 - [runapi-cli-skill](https://github.com/runapi-ai/cli-skill) — 教導 Agent 透過 RunAPI CLI 執行影像、影片、音訊與語言模型工作。 `Type: Skill` · `Platforms: Cross-platform`
