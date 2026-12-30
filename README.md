@@ -72,6 +72,7 @@ This repository is not a package registry, a host for community skill files, a s
 
 #### Creative & Media
 
+- [ecommerce-image-video-preflight-checklist](https://github.com/ApexerAI/ecommerce-image-video-preflight-checklist) — MIT-licensed Agent Skills (`SKILL.md`) for e-commerce white-background checking, batch padding, detail-page slicing, ICC/EXIF/XMP inspection, and 9:16 video safe-zone QA. `Type: Collection` · `Platforms: Cross-platform`
 - [figure-rebuild](https://github.com/TH1RT3EN-LI/figure-rebuild) — Reconstructs paper figures and technical diagrams as editable PowerPoint shapes, live text, and connectors, with audited LaTeX assets. `Type: Skill + CLI` · `Platforms: Codex`
 - [InkRoom Prompts Skill](https://github.com/InkRoom-AI/inkroom-prompts/tree/main/skills/inkroom-prompts) — Finds public image prompts with their original examples and helps rewrite prompt text. `Type: Skill` · `Platforms: Codex, Claude Code`
 - [runapi-cli-skill](https://github.com/runapi-ai/cli-skill) — Teaches agents to run image, video, audio, and language-model jobs through the RunAPI CLI. `Type: Skill` · `Platforms: Cross-platform`
