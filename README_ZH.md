@@ -90,6 +90,7 @@
 
 ### Skill Collections
 
+- [A7s Analytics (A7s.ai)](https://github.com/A7s-AI/a7s/tree/main/skills) — 透過離線唯讀 Node.js 腳本與可選的託管 A7s.ai MCP 工作流程，稽核分析 SDK、遙測呼叫中的個人資料或機密外洩、robots.txt AI 爬蟲存取權限與 SEO 遙測問題。 `Type: Collection` · `Platforms: Cross-platform`
 - [Agent Toolkit](https://github.com/ulises-jeremias/agent-toolkit) — 為程式設計助理提供可重複使用的 Agent Skills 目錄、角色、MCP 範本，以及多代理迴圈與群組工作流程。 `Type: Collection` · `Platforms: Claude Code, Cursor, OpenCode, GitHub Copilot, Windsurf, Pi`
 - [BlockVectra skills](https://github.com/blockvectra/skills) — 引導 Agent 進行 EVM RPC 與索引資料查詢、錢包簽章註冊及 API 金鑰管理。 `Type: Collection` · `Platforms: Claude Code`
 - [Code2Skill](https://github.com/leechen298/Code2Skill) — 將獲授權的應用程式原始碼轉換為可執行的 Function、MCP Tool、工作流程 Skill 與離線測試套件，並提供獨立的流程與原始碼審查 Skill。 `Type: Collection` · `Platforms: Codex, Claude Code, Kimi Code`
