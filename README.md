@@ -112,6 +112,8 @@ This repository is not a package registry, a host for community skill files, a s
 - [Taskade Skills](https://github.com/taskade/skills) — Guides agents through building, checking and fixing Taskade Genesis apps, AI agents and automations in a Taskade workspace through the hosted Taskade MCP server, and through writing code against the Taskade API. `Type: Collection` · `Platforms: Cross-platform`
 - [The Enso Method](https://github.com/EnsoDynamics/enso-method) — Guides coding agents through requirements, design, implementation and review while recording business assumptions with evidence and confidence. `Type: Collection` · `Platforms: Claude Code, Codex`
 
+- [wufei-png skills](https://github.com/wufei-png/skills) — Guides agents through decision making, code review, change simplification, and local session recovery. `Type: Collection` · `Platforms: Codex, Claude Code`
+
 ### Tooling & Integrations
 
 - [Agent QA](https://github.com/vostride/agent-qa) — Runs natural-language web and mobile QA workflows through a CLI, MCP server, and three evidence-oriented Agent Skills. `Type: CLI + MCP + Collection` · `Platforms: Codex, Agent Skills-compatible agents`
