@@ -111,6 +111,7 @@ This repository is not a package registry, a host for community skill files, a s
 - [Suede Creator Skills](https://github.com/JasonColapietro/suede-creator-skills) — A multi-domain collection covering agent orchestration, code review, evaluation, product, design, and growth workflows. `Type: Collection` · `Platforms: Cross-platform`
 - [Taskade Skills](https://github.com/taskade/skills) — Guides agents through building, checking and fixing Taskade Genesis apps, AI agents and automations in a Taskade workspace through the hosted Taskade MCP server, and through writing code against the Taskade API. `Type: Collection` · `Platforms: Cross-platform`
 - [The Enso Method](https://github.com/EnsoDynamics/enso-method) — Guides coding agents through requirements, design, implementation and review while recording business assumptions with evidence and confidence. `Type: Collection` · `Platforms: Claude Code, Codex`
+- [wufei-png skills](https://github.com/wufei-png/skills) — A collection of small, composable skills for making decisions, implementing and reviewing changes, and simplifying code, documentation, and tests. `Type: Collection` · `Platforms: Codex, Claude Code`
 
 ### Tooling & Integrations
 
