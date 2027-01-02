@@ -96,6 +96,7 @@
 - [Community Agent Skills](https://github.com/Cutseven/community-agent-skills) — 引導 Agent 執行收件匣分類、檔案搜尋、會議排程、訂閱追蹤、餐點規劃、備份、任務記錄、翻譯、批次檔案處理與 Cloudflare 基礎架構管理，並在執行不可逆操作前要求確認。 `Type: Collection` · `Platforms: Cross-platform`
 - [CreatorSkills](https://github.com/calebvbi/creator-skills-samples) — 引導 Agent 執行 YouTube 腳本撰寫、縮圖構思、SEO 與受眾輪廓等內容創作者工作流程。 `Type: Collection` · `Platforms: Cross-platform`
 - [EditRoast Open Skills](https://github.com/ELForestBali/editroast-open-skills) — 提供兩個可重複使用的 Agent Skills，協助逐章分析與校對完整書稿，支援本機檔案準備及可續接的處理流程。 `Type: Collection` · `Platforms: Claude Code, Codex`
+- [EvoMesh](https://github.com/qwerty0951/EvoMesh) — 協助 Agent 選擇技能、協調有範圍限制的任務、在本機處理資料、比較結果，並保留經審查的專案經驗。 `Type: Collection` · `Platforms: Codex`
 - [Fillfolio portfolio MCP skills](https://github.com/fillfolio/portfolio-mcp-skills) — 引導 Agent 透過已授權的 Fillfolio MCP 連線，執行唯讀投資組合、現金、支出及預算檢視。 `Type: Collection` · `Platforms: Codex`
 - [Freelancer Ops Free](https://github.com/ChaitanyaKis/freelancer-ops-free) — 將粗略筆記整理成客戶進度更新，並依發票逾期天數撰寫催款提醒及下一封的寄送日期。 `Type: Collection` · `Platforms: Claude, Claude Code`
 - [GoVisit Toolkit](https://github.com/inhotel-io/govisit-toolkit) — 提供可重複使用的 Agent Skills，透過 GoVisit 探索並讀取已發布的目的地、在地商家與旅遊文件。 `Type: Collection` · `Platforms: Claude Code, Codex, GitHub Copilot, Cursor`
