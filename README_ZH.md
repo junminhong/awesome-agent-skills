@@ -62,6 +62,7 @@
 
 #### 溝通與寫作
 
+- [anti-ai-pyramid](https://github.com/huanweide/anti-ai-pyramid) — 使用零依賴 CLI、Aho-Corasick 指紋、滑動視窗熵、zlib 壓縮指標、口述 diff-guard 與 SARIF 報告，協助檢查中文散文與網路小說中的 AI 寫作痕跡。 `Type: Skill + CLI` · `Platforms: Cross-platform`
 - [essay-writer](https://github.com/shimellism-eng/essay-writer-editor/tree/main/skills/essay-writer) — 規劃、起草、研究、編修與審閱文章，同時保留作者語氣、證據與不確定性。 `Type: Skill` · `Platforms: Codex, Agent Skills-compatible agents`
 - [gen-ui](https://github.com/yeqiana/gen-ui) — 將 AI 回答整理成易讀的 Markdown 或離線 HTML 報告，同時保留證據與不確定性。 `Type: Skill` · `Platforms: Codex, Claude Code`
 - [natural-writing](https://github.com/QwQBiG/skills/tree/main/skills/natural-writing) — 指導 Agent 撰寫、潤飾及審閱中文與英文內容，保留作者語氣和有用細節。 `Type: Skill` · `Platforms: Codex`

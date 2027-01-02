@@ -62,6 +62,7 @@ This repository is not a package registry, a host for community skill files, a s
 
 #### Communication & Writing
 
+- [anti-ai-pyramid](https://github.com/huanweide/anti-ai-pyramid) — Audits and checks Chinese prose and web fiction for AI-writing patterns using a zero-dependency CLI, Aho-Corasick fingerprints, sliding-window entropy, zlib compression metrics, dictation diff-guard, and SARIF reporting. `Type: Skill + CLI` · `Platforms: Cross-platform`
 - [essay-writer](https://github.com/shimellism-eng/essay-writer-editor/tree/main/skills/essay-writer) — Plans, drafts, researches, edits, and reviews essays while preserving voice, evidence, and uncertainty. `Type: Skill` · `Platforms: Codex, Agent Skills-compatible agents`
 - [gen-ui](https://github.com/yeqiana/gen-ui) — Organizes AI answers into readable Markdown or offline HTML reports while preserving evidence and uncertainty. `Type: Skill` · `Platforms: Codex, Claude Code`
 - [natural-writing](https://github.com/QwQBiG/skills/tree/main/skills/natural-writing) — Guides agents in writing, editing, and reviewing Chinese and English prose while preserving the author's voice and useful detail. `Type: Skill` · `Platforms: Codex`
