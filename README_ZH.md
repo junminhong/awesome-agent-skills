@@ -127,6 +127,7 @@
 - [looot](https://github.com/loootai/looot-plugin) — 透過一個預付 API Key，為 Agent 提供工作信箱與電話查詢、信箱驗證及公司資訊補全。 `Type: Plugin` · `Platforms: Claude Code, Codex, Cursor`
 - [OpenSocrates](https://github.com/ParkerHwang/OpenSocrates) — 以可重複使用的推理程序，引導 Agent 檢查假設、比較選項及評估證據。 `Type: Plugin + Skill` · `Platforms: Claude, Claude Code, Codex, Antigravity`
 - [QFactory](https://github.com/0design/qfactory-skill) — 引導 Agent 從 QFactory 目錄尋找及調整可重複使用的工作流程，再透過 Q-Core 在本機執行已核准的工作流程（[網站](https://qfactory.io)）。 `Type: Plugin + Skill` · `Platforms: Claude Code, Codex`
+- [Remembrance](https://github.com/DreamArkInc/remembrance-skills/tree/master/packages/claude-code-plugin) — 讓 Claude Code 在共享技能庫中搜尋經過審查的程式開發技能，並在相關任務中重複使用。 `Type: MCP + Plugin + Skill` · `Platforms: Claude Code`
 - [rhost](https://github.com/starfield17/rhost) — 讓 Agent 在可透過 SSH 連線的 Linux 主機上，以近似本機程序的語義執行一般指令。 `Type: CLI + Plugin + Skill` · `Platforms: Agent Skills-compatible agents`
 - [SandBase](https://github.com/sandbaseai/cli) — 透過本機 CLI 管理的 MCP 橋接器與 Agent Skill，讓 AI Agent 連接統一的模型與工具 API。 `Type: CLI + MCP + Skill` · `Platforms: Cross-platform`
 - [SensAI GSC](https://github.com/sensai-academy/sensai-gsc) — 讓 Agent 透過本機 MCP 伺服器或命令列工具，以唯讀方式存取 Google Search Console 的資源、搜尋成效、Sitemap 和網址審查資料。 `Type: CLI + MCP` · `Platforms: Claude Code, Codex, Claude Desktop, Cursor, VS Code`
